@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#f6f1e5">
+<title>Vynox | دفتر موشن‌گرافیک و تدوین</title>
+<link rel="stylesheet" href="album.css">
+<body id="top"><div class="book">
+<header><a class="brand" dir="ltr" href="#top"><svg width="35" height="32" viewBox="0 0 35 32" aria-hidden="true"><path fill="#ed603d" d="M1 3h10l8 17L26 3h9L22 30h-8Z"/><path fill="#174c42" d="M14 3h9l-4.5 10z"/></svg>Vynox</a>
+<nav><a href="#album">نمونه‌کارها</a><button id="watch">شوریل</button><button class="ink" id="price">محاسبه قیمت</button></nav></header>
+<main>
+<section class="hero">
+<div><span class="hand small">استودیوی موشن‌گرافیک و تدوین</span>
+<h1>دفترِ حرکت<br><em>بیست سبک</em> موشن</h1>
+<p>از قصه‌های کاغذی تا انیمیشن سه‌بعدی. یک عکس را باز کنید، فیلمش را ببینید و هزینهٔ ساخت ویدیوی خودتان را حساب کنید.</p>
+<a class="primary" href="#album">ورق زدن دفتر <span>↓</span></a>
+<svg class="arrow" width="92" height="48" viewBox="0 0 92 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M84 12Q56 42 46 21C40 1 71 8 50 24Q36 36 8 25M18 20 7 25l7 10"/></svg></div>
+<div class="stack"><button id="reel" class="photo"><span class="tape"></span><span class="shot"><img fetchpriority="high" src="posters/Vynox-Final.webp" alt=""><i></i></span><span class="row"><b class="hand">گلچین کارها</b><span>۵۰ ثانیه</span></span></button>
+<svg class="rays" viewBox="0 0 70 70" fill="none" stroke="#e35a37" stroke-width="5" stroke-linecap="round" aria-hidden="true"><path d="M55 49 24 21M66 35 58 7M38 61 6 55"/></svg></div>
+</section>
+<ol class="how"><li><b>۱</b> سبک دلخواهت را پیدا کن</li><li><b>۲</b> فیلم را ببین</li><li><b>۳</b> قیمت پروژه را حساب کن</li></ol><section id="album"><div class="row"><h2>نمونه‌کارها</h2><span id="count" aria-live="polite"></span></div>
+<p class="introRate">تعرفهٔ شروع همکاری · ساخت ویدیوی ۳۰ ثانیه‌ای از ۵۰۰ هزار تومان</p><div id="filters" role="group" aria-label="دسته‌بندی نمونه‌ها"></div>
+<div id="gallery"></div>
+</section>
+<section id="details" hidden tabindex="-1" aria-labelledby="sampleTitle">
+<div class="row"><div><span id="en" dir="ltr"></span><h2 id="sampleTitle"></h2></div><button id="close" aria-label="بستن جزئیات">×</button></div>
+<div class="pair">
+<div><video id="movie" controls controlslist="nodownload" draggable="false" playsinline preload="none"></video><p class="rights">این ویدیو فقط برای تماشای نمونه‌کار است. دانلود، کپی، انتشار یا بازنشر تمام یا بخشی از آن بدون اجازهٔ کتبی Vynox مجاز نیست.</p><div class="row controls"><button id="toggle">پخش فیلم</button><button id="full">تمام‌صفحه</button><button id="jump">برآورد هزینه ↓</button></div></div>
+<div><div id="spec"></div>
+<h3>ظاهر این سبک</h3><p id="look"></p><h3>مناسب برای</h3><p id="uses"></p>
+<div id="note"></div></div></div>
+<form id="calc">
+<h2 class="hand">ویدیوی شما</h2>
+<div class="pair">
+<div>
+<label for="style">۱. سبک ویدیو</label><select id="style"></select>
+<label for="topic">۲. موضوع پروژه</label>
+<textarea id="topic" rows="2" maxlength="500" placeholder="مثلاً معرفی اپلیکیشن سفارش غذا"></textarea>
+<button id="example" type="button">استفاده از موضوع نمونه</button>
+<label for="seconds">۳. مدت ویدیو به ثانیه</label>
+<div class="duration"><input id="seconds" inputmode="numeric" maxlength="4" value="۳۰" autocomplete="off"><button type="button" data-sec="15">۱۵</button><button type="button" data-sec="30">۳۰</button><button type="button" data-sec="60">۶۰</button><button type="button" data-sec="90">۹۰</button></div>
+<label for="format">۴. قاب موردنیاز</label><select id="format"><option>افقی (۱۶ به ۹)</option><option>عمودی (۹ به ۱۶)</option><option>مربع (۱ به ۱)</option></select>
+<fieldset><legend>۵. امکانات رایگان</legend>
+<label><input type="checkbox" id="sub" checked> زیرنویس فارسی <b>رایگان</b></label>
+<label><input type="checkbox" id="music" checked> موسیقی پس‌زمینه <b>رایگان</b></label>
+<p>اگر آهنگ ندارید، خودمان موسیقی مناسب ویدیو را بدون هزینهٔ اضافه آماده می‌کنیم.</p>
+<label><input type="checkbox" id="sfx" checked> افکت‌های صوتی <b>رایگان</b></label>
+</fieldset>
+<fieldset><legend>۶. متن و سناریو</legend>
+<label><input type="radio" name="writer" id="client" checked> متن و سناریو را خودم می‌دهم.</label>
+<label><input type="radio" name="writer" id="studio"> وینوکس برایم بنویسد.</label>
+<p id="writingFee"></p></fieldset>
+<fieldset><legend>۷. هماهنگی‌های پروژه</legend><label><input type="checkbox" id="voice"> گویندگی فارسی</label><label><input type="checkbox" id="story"> تأیید استوری‌بورد پیش از ساخت</label></fieldset>
+</div>
+<aside><h3>برآورد اولیه</h3><p id="rate"></p><div id="costs"><div>ساخت ویدیو <b id="base"></b></div><div>متن و سناریو <b id="extra"></b></div><div>امکانات رایگان <b>۰ تومان</b></div></div><strong id="total" aria-live="polite"></strong>
+<p class="fine">این مبلغ برای یک خروجی است. هزینهٔ گویندگی در صورت درخواست، جداگانه توافق می‌شود. قیمت نهایی پس از بررسی موضوع مشخص می‌شود.</p>
+<label for="order">متن آمادهٔ سفارش</label><textarea id="order" readonly rows="8"></textarea>
+<button class="primary" id="copy" type="button">کپی متن سفارش</button><span id="status" role="status"></span>
+<p class="fine">متن را در همان گفت‌وگوی دیوار، پونیشا یا کارلنسر که از آن وارد شدید، بفرستید. اینجا پیامی ارسال نمی‌شود.</p></aside>
+</div></form>
+<div class="row bottom"><button id="prev">→ قبلی</button><button id="back">بازگشت به دفتر</button><button id="next">بعدی ←</button></div>
+</section>
+</main><footer><span>© Vynox · این آثار نمونه‌کارهای مستقل استودیو هستند. بازنشر بدون اجازهٔ کتبی مجاز نیست.</span><a href="#top">بازگشت به بالا ↑</a></footer>
+</div><dialog id="modal" aria-label="شوریل وینوکس"><div class="row"><b>شوریل Vynox</b><button id="shut" aria-label="بستن شوریل">×</button></div><video controls controlslist="nodownload" draggable="false" playsinline preload="none" id="show"></video><p class="rights">این ویدیو فقط برای تماشای نمونه‌کار است. دانلود، کپی، انتشار یا بازنشر تمام یا بخشی از آن بدون اجازهٔ کتبی Vynox مجاز نیست.</p></dialog>
+<script src="rates.js"></script><script src="catalog.js"></script><script src="album.js"></script></body></html>
+
+
